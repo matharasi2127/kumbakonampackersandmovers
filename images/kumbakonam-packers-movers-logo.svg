@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="96" viewBox="0 0 420 96" role="img" aria-labelledby="logo-title">
+  <title id="logo-title">Kumbakonam Packers and Movers</title>
+  <rect x="4" y="6" width="84" height="84" rx="16" fill="#12345a"/>
+  <path d="M16 65h61v7H16z" fill="#f5f7fa"/>
+  <rect x="19" y="36" width="36" height="27" rx="3" fill="#e58b22"/>
+  <path d="M55 43h14l10 11v9H55z" fill="#f5f7fa"/>
+  <path d="M59 47h8l6 7H59z" fill="#9dd4e4"/>
+  <path d="M15 61h64v5H15z" fill="#e58b22"/>
+  <circle cx="33" cy="69" r="7" fill="#202a36"/>
+  <circle cx="33" cy="69" r="3" fill="#f5f7fa"/>
+  <circle cx="67" cy="69" r="7" fill="#202a36"/>
+  <circle cx="67" cy="69" r="3" fill="#f5f7fa"/>
+  <path d="M18 77h57" stroke="#e58b22" stroke-linecap="round" stroke-width="3"/>
+  <text x="106" y="48" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700">Kumbakonam</text>
+  <text x="108" y="72" fill="#e58b22" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="2.3">PACKERS &amp; MOVERS</text>
+</svg>
